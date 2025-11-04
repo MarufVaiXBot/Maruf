@@ -1,0 +1,135 @@
+:host(.alert) {
+    padding: 0.75rem 1.25rem;
+    border: 1px solid transparent;
+    border-radius: 0.25rem;
+    /* Don't set margin because that will not render correctly! */
+    /* margin-bottom: 1rem; */
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+:host(.alert) a {
+    color: rgb(11, 46, 19); /* #002752; */
+    font-weight: 700;
+    text-decoration: rgb(11, 46, 19);
+    text-decoration-color: rgb(11, 46, 19);
+    text-decoration-line: none;
+    text-decoration-style: solid;
+    text-decoration-thickness: auto;
+}
+
+:host(.alert) a:hover {
+    color: rgb(11, 46, 19);
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+:host(.alert-primary) {
+    color: var(--primary-text-color);
+    background-color: var(--primary-bg-color);
+    border-color: #b8daff;
+}
+:host(.alert-primary) hr {
+    border-top-color: #9fcdff;
+}
+
+:host(.alert-secondary) {
+    color: var(--secondary-text-color);
+    background-color: var(--secondary-bg-color);
+    border-color: #d6d8db;
+}
+
+:host(.alert-secondary) hr {
+    border-top-color: #c8cbcf;
+}
+
+:host(.alert-success) {
+    color: var(--success-text-color);
+    background-color: var(--success-bg-color);
+    border-color: #c3e6cb;
+}
+
+:host(.alert-success) hr {
+    border-top-color: #b1dfbb;
+}
+
+:host(.alert-info) {
+    color: var(--info-text-color);
+    background-color: var(--info-bg-color);
+    border-color: #bee5eb;
+}
+
+:host(.alert-info) hr {
+    border-top-color: #abdde5;
+}
+
+:host(.alert-warning) {
+    color: var(--warning-text-color);
+    background-color: var(--warning-bg-color);
+    border-color: #ffeeba;
+  }
+
+:host(.alert-warning) hr {
+    border-top-color: #ffe8a1;
+}
+
+:host(.alert-danger) {
+    color: var(--danger-text-color);
+    background-color: var(--danger-bg-color);
+    border-color: #f5c6cb;
+}
+:host(.alert-danger) hr {
+    border-top-color: #f1b0b7;
+}
+
+:host(.alert-light) {
+    color: var(--light-text-color);
+    background-color: var(--light-bg-color);
+    border-color: #fdfdfe;
+  }
+:host(.alert-light) hr {
+    border-top-color: #ececf6;
+}
+
+:host(.alert-dark) {
+    color: var(--dark-text-color);
+    background-color: var(--dark-bg-color);
+    border-color: #c6c8ca;
+  }
+:host(.alert-dark) hr {
+    border-top-color: #b9bbbe;
+}
+
+/* adjfæl */
+
+:host(.alert-primary) a {
+    color: #002752;
+}
+
+:host(.alert-secondary) a {
+    color: #202326;
+}
+
+:host(.alert-success) a {
+    color: #0b2e13;
+}
+
+:host(.alert-info) a {
+    color: #062c33;
+}
+
+:host(.alert-warning) a {
+    color: #533f03;
+}
+
+:host(.alert-danger) a {
+    color: #491217;
+}
+
+:host(.alert-light) a {
+    color: #686868;
+}
+
+:host(.alert-dark) a {
+    color: #040505;
+}
