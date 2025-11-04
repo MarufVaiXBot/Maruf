@@ -1,0 +1,10 @@
+awscli
+bokeh
+ipywidgets
+jupyter_bokeh
+jupyterlab
+jupyterlab-open-url-parameter
+jupyterlite
+nbformat
+pkginfo
+pyviz_comms
